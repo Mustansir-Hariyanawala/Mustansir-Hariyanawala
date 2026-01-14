@@ -35,25 +35,22 @@
 
 ### 🏆 Achievements & Coding Stats
 
-* [cite_start]**Codeforces:** Specialist [cite: 14]
-* [cite_start]**CodeChef:** 2-Star Rating [cite: 12]
-* [cite_start]**LeetCode:** 400+ Problems Solved [cite: 13]
-* [cite_start]**Hackathons:** 1st Runner Up at Blood Bytes 4.0 [cite: 15]
+**Competitive Progeramming:** 1st Runner Up at Blood Bytes 4.0 [cite: 15]
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Your-GitHub-Username&show_icons=true&theme=tokyonight&hide_border=true" alt="Mustansir's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Your-GitHub-Username&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mustansir-Hariyanawala&show_icons=true&theme=tokyonight&hide_border=true" alt="Mustansir's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mustansir-Hariyanawala&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/your-linkedin-profile">
+  <a href="https://www.linkedin.com/in/mustansir-hariyanawala">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:your-email@example.com">
+  <a href="mailto:mustansir.hariyanawala@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
