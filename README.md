@@ -1,13 +1,8 @@
 <h1 align="center">Hi, This is Mustansir Hariyanawala 👋</h1>
 
 <p align="center">
-  I'm a final-year <b>Computer Engineering Student</b> and a <b>Cyber Analyst Fellow</b> passionate about the intersection of Artificial Intelligence and Cybersecurity.
+  I'm a third-year <b>Computer Engineering Student</b> and an <b>ML Enthusaiast</b> passionate about diving deep into Artificial Intelligence and Machine Learning.
 </p>
-
-<p align="center">
-  Currently, I am working on <b>Red Teaming</b> projects and automating penetration testing using <b>LLMs</b> at DeepCytes AI. I also love solving complex algorithmic problems and building full-stack applications with AI integration.
-</p>
-
 ---
 
 ### 🚀 Tech Stack
@@ -38,13 +33,6 @@
 **Competitive Progeramming:** 1st Runner Up at Blood Bytes 4.0 [cite: 15]
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mustansir-Hariyanawala&show_icons=true&theme=tokyonight&hide_border=true" alt="Mustansir's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mustansir-Hariyanawala&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mustansir-hariyanawala">
